@@ -8,7 +8,7 @@ a Arduino that uses a physical keypad for input
 ![Hardware](https://github.com/wisehackermonkey/java_gpio_raspi/blob/master/HOW%20TO%20SETUP/hardware_v1.jpg?raw=true)
 
 ## Install
-`
+
 
 ---------------------------------------
 PHOTO VERSION OF INSTALL
@@ -87,9 +87,6 @@ click connect
 1. ![SETUP](https://github.com/wisehackermonkey/java_gpio_raspi/blob/master/HOW%20TO%20SETUP/setup_v18.PNG?raw=true)
 1. ![SETUP](https://github.com/wisehackermonkey/java_gpio_raspi/blob/master/HOW%20TO%20SETUP/setup_v19.PNG?raw=true)
 1. ![SETUP](https://github.com/wisehackermonkey/java_gpio_raspi/blob/master/HOW%20TO%20SETUP/setup_v20.PNG?raw=true)
-
-`
-
 
 ## resources
 //LINKS
